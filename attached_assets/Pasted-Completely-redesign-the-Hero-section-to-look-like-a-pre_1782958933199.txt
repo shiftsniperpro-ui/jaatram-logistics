@@ -1,0 +1,132 @@
+Completely redesign the Hero section to look like a premium logistics company website similar to DHL, FedEx, UPS, Amazon Logistics, Maersk, Ryder, or XPO Logistics.
+
+The current hero feels static. I want it to feel alive, premium, modern, and built for enterprise customers.
+
+HERO REQUIREMENTS
+
+• Replace the current background image with a full-screen cinematic hero.
+
+• If possible, use a looping background video (8–15 seconds) showing:
+  - Multiple branded navy delivery vans driving on highways
+  - Drivers loading packages
+  - Warehouse operations
+  - Fleet leaving distribution center
+  - Delivery driver handing package to customer
+  - Beautiful Toronto skyline
+  - Golden hour lighting
+  - Premium cinematic camera movements
+
+If video isn't possible, create a slideshow that automatically transitions every 5 seconds using the uploaded images.
+
+Use the uploaded images first.
+
+Then generate additional realistic logistics images matching the exact same branding:
+
+- Jaatram Logistics navy blue vans
+- Gold company logo
+- Drivers wearing navy uniforms with company logo
+- Premium warehouses
+- Fleet operations
+- Happy customers receiving deliveries
+- Office staff working
+- Drivers scanning packages
+- Modern Canadian logistics environment
+
+Apply a dark navy overlay (60–70%) over every hero image/video so the white text is easy to read.
+
+LEFT SIDE CONTENT
+
+Small badge:
+PRECISION • SPEED • TRUST
+
+Headline:
+
+Reliable Last-Mile
+Delivery Solutions
+Across Canada
+
+Highlight "Across Canada" in gold.
+
+Subheading:
+
+Professional logistics, parcel delivery, fleet management and business delivery solutions built for growing companies across Canada.
+
+Buttons:
+
+Primary:
+Get a Quote
+
+Secondary:
+Become a Partner
+
+Add smooth hover animations.
+
+RIGHT SIDE
+
+If using video:
+No extra content.
+
+If using image:
+Show one premium branded Jaatram van with realistic lighting.
+
+BOTTOM OF HERO
+
+Floating premium statistics card.
+
+Include:
+
+6,000+
+Deliveries Completed
+
+140+
+Team Members
+
+3
+Provinces Served
+
+7 Days
+Operations
+
+99%
+On-Time Delivery
+
+Use glassmorphism with slight blur.
+
+MICRO ANIMATIONS
+
+• Headline fades upward
+• Buttons slide upward
+• Statistics fade in one by one
+• Mouse scroll indicator
+• Floating particles
+• Slight parallax effect
+• Smooth image zoom
+• Premium loading animation
+
+STYLE
+
+Dark Navy (#081C2E)
+
+Gold (#D4AF37)
+
+White
+
+Luxury corporate design
+
+Lots of whitespace
+
+Rounded corners
+
+Glass cards
+
+Soft shadows
+
+Smooth transitions
+
+Fast loading
+
+Mobile responsive
+
+Do not make it look like a template.
+
+It should feel like a $30,000 custom enterprise logistics website.

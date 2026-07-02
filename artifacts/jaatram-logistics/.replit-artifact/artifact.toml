@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Jaatram Logistics"
+version = "1.0.0"
+id = "artifacts/jaatram-logistics"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23080
+
+[services.development]
+run = "pnpm --filter @workspace/jaatram-logistics run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/jaatram-logistics", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/jaatram-logistics/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23080"
+BASE_PATH = "/"

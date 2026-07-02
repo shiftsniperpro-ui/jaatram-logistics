@@ -1,0 +1,61 @@
+Create a premium modern website for Jaatram Logistics.
+
+Use the uploaded logo and all uploaded brand images. Also create/add more realistic logistics-related image sections that match the same style: navy vans, gold logo, delivery drivers, warehouse, office, package delivery, fleet, and Toronto/Canada logistics look.
+
+Brand style:
+Dark navy, gold, white, premium corporate logistics design.
+Website must look professional enough for delivery contracts and business partnerships.
+
+Pages:
+1. Home
+2. About
+3. Services
+4. Fleet
+5. Business Partnerships
+6. Careers
+7. Get a Quote
+8. Track Shipment
+9. Contact
+
+Homepage sections:
+- Hero section with branded van image
+- Headline: Reliable Last-Mile Delivery Solutions Across Canada
+- Subheadline: Professional logistics, parcel delivery, fleet support, and business delivery solutions for e-commerce sellers, retailers, and growing companies.
+- Buttons: Get a Quote, Join Our Team
+- Stats: 6,000+ Deliveries, 140+ Team Members, 3 Provinces, 7-Day Operations
+- Services cards
+- Fleet section
+- Warehouse/operations section
+- Business partnerships section
+- Careers CTA
+- Reviews
+- FAQ
+- Contact form
+- Footer
+
+Services:
+Last-mile delivery, parcel delivery, e-commerce delivery, retail delivery, vehicle transport, fleet support, scheduled delivery, warehouse support, route support.
+
+Business Partnerships page:
+Make it for businesses that need delivery support. Mention e-commerce sellers, retailers, marketplaces, warehouses, and logistics partners.
+Do not show Amazon or eBay logos unless they are real partners. Use wording like “marketplace and e-commerce delivery support.”
+
+Careers page:
+Add driver application form:
+Full name, phone, email, city, licence type, experience, availability, resume upload, message.
+
+Get Quote page:
+Pickup city, delivery city, package type, weight, delivery date, business name, phone, email, message.
+
+Track Shipment page:
+Add tracking number input and show “Tracking system coming soon” placeholder.
+
+AI chatbot:
+Add a floating AI chatbot button bottom-right.
+Chatbot should answer about services, delivery areas, quote requests, careers, business partnerships, and contact info.
+For now make it frontend demo only.
+
+Design:
+Mobile responsive, premium animations, clean layout, strong typography, trust badges, modern cards, dark sections, gold highlights.
+Use professional logistics icons.
+Make it SEO optimized with title, meta description, headings, and schema-ready structure.
